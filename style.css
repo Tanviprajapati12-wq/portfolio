@@ -1,0 +1,128 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #FAF3EF;
+    color: #70504D;
+}
+
+header {
+    background: #B98787;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #70504D;
+}
+
+header h2 {
+    color: #FAF3EF;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #FAF3EF;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #70504D;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+h1 {
+    color: #70504D;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #70504D;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #70504D;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #B98787;
+    padding: 25px;
+    margin: 15px auto;
+    border: 1px solid #70504D;
+    border-radius: 12px;
+    max-width: 750px;
+}
+
+.btn {
+    display: inline-block;
+    background: #B98787;
+    color: #FAF3EF;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 10px;
+}
+
+.btn:hover {
+    background: #70504D;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #FAF3EF;
+    color: #70504D;
+    border: 1px solid #B98787;
+    border-radius: 6px;
+}
+
+button {
+    background: #B98787;
+    color: #FAF3EF;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #B98787;
+    padding: 20px;
+    margin-top: 50px;
+    color: #FAF3EF;
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
